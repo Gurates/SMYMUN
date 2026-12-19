@@ -47,7 +47,7 @@ export const CommitteesPage: React.FC<CommitteesPageProps> = ({ onNavigate, onSe
                 <div className="committee-copy">
                   <h2 id={`title-${committee.id}`}>{committee.name}</h2>
                   {committee.description && <p className="committee-description">{committee.description}</p>}
-                  <div className="committee-agenda"><h3>Agenda</h3><p>{committee.agenda}</p></div>
+                  {committee.agenda && <div className="committee-agenda"><h3>Agenda</h3><p>{committee.agenda}</p></div>}
                   {staff.length > 0 && (
                     <dl className="committee-team">
                       {staff.map(member => <div key={member.label}><dt>{member.label}</dt><dd>{member.value}</dd></div>)}

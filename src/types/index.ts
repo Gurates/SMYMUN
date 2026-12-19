@@ -14,7 +14,7 @@ export interface Committee {
   acronym: string;
   name: string;
   shortTitle?: string;
-  agenda: string;
+  agenda?: string;
   description?: string;
   level?: 'Beginner' | 'Intermediate' | 'Advanced' | 'Expert' | 'Specialized Crisis';
   seats?: number | string;
