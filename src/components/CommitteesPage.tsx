@@ -23,8 +23,8 @@ export const CommitteesPage: React.FC<CommitteesPageProps> = ({ onNavigate, onSe
       <div className="committees-list">
         {COMMITTEES_DATA.map((committee, index) => {
           const staff = [
-            { label: 'USG', value: Array.isArray(committee.usg) ? committee.usg.join(', ') : committee.usg },
-            { label: 'Academic Assistant', value: committee.acas },
+            { label: 'USG', value: [committee.usg ?? []].flat().join(', ') },
+            { label: 'Academic Assistant', value: [committee.acas ?? []].flat().join(', ') },
             { label: 'Head of Crisis', value: committee.hoc },
             { label: 'Crisis Team Member', value: committee.ctm },
             { label: 'Rapporteur', value: committee.rapporteur },
@@ -33,7 +33,7 @@ export const CommitteesPage: React.FC<CommitteesPageProps> = ({ onNavigate, onSe
             <section className="committee-section" id={`committee-${committee.id}`} key={committee.id} aria-labelledby={`title-${committee.id}`}>
               <div className="committee-section-header">
                 <p className="committees-eyebrow"><span className="committee-number">{String(index + 1).padStart(2, '0')}</span>{committee.acronym}</p>
-                <p className="committee-meta">{committee.level}<span aria-hidden="true">·</span>{committee.seats} seats</p>
+                {committee.level && committee.seats && <p className="committee-meta">{committee.level}<span aria-hidden="true">·</span>{committee.seats} seats</p>}
               </div>
               <div className={`committee-section-body${committee.image ? '' : ' committee-without-poster'}`}>
                 {committee.image && (
@@ -46,7 +46,7 @@ export const CommitteesPage: React.FC<CommitteesPageProps> = ({ onNavigate, onSe
                 )}
                 <div className="committee-copy">
                   <h2 id={`title-${committee.id}`}>{committee.name}</h2>
-                  <p className="committee-description">{committee.description}</p>
+                  {committee.description && <p className="committee-description">{committee.description}</p>}
                   <div className="committee-agenda"><h3>Agenda</h3><p>{committee.agenda}</p></div>
                   {staff.length > 0 && (
                     <dl className="committee-team">

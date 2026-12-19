@@ -1,155 +1,95 @@
 [
   {
-    "id": "committee-1",
-    "acronym": "GA",
-    "name": "General Assembly",
-    "shortTitle": "Agenda to be announced",
+    "id": "prens",
+    "acronym": "PRENS",
+    "name": "Prens",
     "agenda": "The committee agenda will be announced soon.",
-    "description": "Explore international issues, exchange perspectives, and work together on solutions. Further committee details will be announced soon.",
-    "level": "Beginner",
-    "seats": "TBA",
-    "president": "Academic team to be announced",
-    "usg": "To be announced",
-    "acas": "To be announced",
-    "accentColor": "#c86868",
-    "flameFocus": "International cooperation",
-    "image": "/images/committee-placeholder.svg",
-    "gradient": "linear-gradient(155deg, #2d0e1e 0%, #15060f 100%)"
+    "usg": [
+      "Kuzey Kayis"
+    ],
+    "acas": [
+      "Kerem Yeğin",
+      "Ayaz Boz"
+    ],
+    "image": "/images/committees/prens.webp"
   },
   {
-    "id": "committee-2",
+    "id": "unwomen",
+    "acronym": "UN WOMEN",
+    "name": "United Nations Entity for Gender Equality and the Empowerment of Women",
+    "agenda": "Reducing gender-based imbalances in virtual environments and ensuring equality in the metaverse.",
+    "usg": [
+      "Ecrin Tügen",
+      "Yigit Sabri Pune"
+    ],
+    "image": "/images/committees/unwomen.webp"
+  },
+  {
+    "id": "unsc",
     "acronym": "UNSC",
     "name": "United Nations Security Council",
-    "shortTitle": "Agenda to be announced",
-    "agenda": "The committee agenda will be announced soon.",
-    "description": "Explore international issues, exchange perspectives, and work together on solutions. Further committee details will be announced soon.",
-    "level": "Beginner",
-    "seats": "TBA",
-    "president": "Academic team to be announced",
-    "usg": "To be announced",
-    "acas": "To be announced",
-    "accentColor": "#c86868",
-    "flameFocus": "International cooperation",
-    "image": "/images/committee-placeholder.svg",
-    "gradient": "linear-gradient(155deg, #2d0e1e 0%, #15060f 100%)"
+    "agenda": "Addressing the Escalation of the Iran-United States-Israel Conflict and Its Threats to International Peace and Security",
+    "usg": [
+      "Beril Korkmaz"
+    ],
+    "acas": [
+      "Ada Narin Koç"
+    ],
+    "image": "/images/committees/unsc.webp"
   },
   {
-    "id": "committee-3",
-    "acronym": "WHO",
-    "name": "World Health Organization",
-    "shortTitle": "Agenda to be announced",
+    "id": "undp",
+    "acronym": "UNDP",
+    "name": "United Nations Development Programme",
     "agenda": "The committee agenda will be announced soon.",
-    "description": "Explore international issues, exchange perspectives, and work together on solutions. Further committee details will be announced soon.",
-    "level": "Beginner",
-    "seats": "TBA",
-    "president": "Academic team to be announced",
-    "usg": "To be announced",
-    "acas": "To be announced",
-    "accentColor": "#c86868",
-    "flameFocus": "International cooperation",
-    "image": "/images/committee-placeholder.svg",
-    "gradient": "linear-gradient(155deg, #2d0e1e 0%, #15060f 100%)"
+    "usg": [
+      "Güldeniz Kılınç"
+    ],
+    "acas": [
+      "Ada Akamca"
+    ],
+    "image": "/images/committees/undp.webp"
   },
   {
-    "id": "committee-4",
-    "acronym": "UNHRC",
-    "name": "Human Rights Council",
-    "shortTitle": "Agenda to be announced",
-    "agenda": "The committee agenda will be announced soon.",
-    "description": "Explore international issues, exchange perspectives, and work together on solutions. Further committee details will be announced soon.",
-    "level": "Advanced",
-    "seats": "TBA",
-    "president": "Academic team to be announced",
-    "usg": "To be announced",
-    "acas": "To be announced",
-    "accentColor": "#c86868",
-    "flameFocus": "International cooperation",
-    "image": "/images/committee-placeholder.svg",
-    "gradient": "linear-gradient(155deg, #2d0e1e 0%, #15060f 100%)"
+    "id": "ceu",
+    "acronym": "CEU",
+    "name": "Council of the European Union",
+    "agenda": "2011 İstanbul Convention",
+    "usg": [
+      "Bahar Uymaz",
+      "Gorkem Ilhan"
+    ],
+    "image": "/images/committees/ceu.webp"
   },
   {
-    "id": "committee-5",
-    "acronym": "ECOSOC",
-    "name": "Economic and Social Council",
-    "shortTitle": "Agenda to be announced",
-    "agenda": "The committee agenda will be announced soon.",
-    "description": "Explore international issues, exchange perspectives, and work together on solutions. Further committee details will be announced soon.",
-    "level": "Advanced",
-    "seats": "TBA",
-    "president": "Academic team to be announced",
-    "usg": "To be announced",
-    "acas": "To be announced",
-    "accentColor": "#c86868",
-    "flameFocus": "International cooperation",
-    "image": "/images/committee-placeholder.svg",
-    "gradient": "linear-gradient(155deg, #2d0e1e 0%, #15060f 100%)"
+    "id": "unodc",
+    "acronym": "UNODC",
+    "name": "United Nations Office on Drugs and Crime",
+    "agenda": "Strengthening International Cooperation to Combat Transnational Human Trafficking and Migrant Smuggling Networks",
+    "usg": [
+      "Yağmur Erdem",
+      "Yusuf Say"
+    ],
+    "image": "/images/committees/unodc.webp"
   },
   {
-    "id": "committee-6",
-    "acronym": "UNEP",
-    "name": "United Nations Environment Programme",
-    "shortTitle": "Agenda to be announced",
-    "agenda": "The committee agenda will be announced soon.",
-    "description": "Explore international issues, exchange perspectives, and work together on solutions. Further committee details will be announced soon.",
-    "level": "Advanced",
-    "seats": "TBA",
-    "president": "Academic team to be announced",
-    "usg": "To be announced",
-    "acas": "To be announced",
-    "accentColor": "#c86868",
-    "flameFocus": "International cooperation",
-    "image": "/images/committee-placeholder.svg",
-    "gradient": "linear-gradient(155deg, #2d0e1e 0%, #15060f 100%)"
+    "id": "fbi",
+    "acronym": "FBI",
+    "name": "Federal Bureau of Investigation",
+    "agenda": "The disappearance of D.B. Cooper",
+    "usg": [
+      "Eylül Dur"
+    ],
+    "image": "/images/committees/fbi.webp"
   },
   {
-    "id": "committee-7",
-    "acronym": "UNESCO",
-    "name": "United Nations Educational, Scientific and Cultural Organization",
-    "shortTitle": "Agenda to be announced",
-    "agenda": "The committee agenda will be announced soon.",
-    "description": "Explore international issues, exchange perspectives, and work together on solutions. Further committee details will be announced soon.",
-    "level": "Advanced",
-    "seats": "TBA",
-    "president": "Academic team to be announced",
-    "usg": "To be announced",
-    "acas": "To be announced",
-    "accentColor": "#c86868",
-    "flameFocus": "International cooperation",
-    "image": "/images/committee-placeholder.svg",
-    "gradient": "linear-gradient(155deg, #2d0e1e 0%, #15060f 100%)"
-  },
-  {
-    "id": "committee-8",
-    "acronym": "DISEC",
-    "name": "Disarmament and International Security Committee",
-    "shortTitle": "Agenda to be announced",
-    "agenda": "The committee agenda will be announced soon.",
-    "description": "Explore international issues, exchange perspectives, and work together on solutions. Further committee details will be announced soon.",
-    "level": "Advanced",
-    "seats": "TBA",
-    "president": "Academic team to be announced",
-    "usg": "To be announced",
-    "acas": "To be announced",
-    "accentColor": "#c86868",
-    "flameFocus": "International cooperation",
-    "image": "/images/committee-placeholder.svg",
-    "gradient": "linear-gradient(155deg, #2d0e1e 0%, #15060f 100%)"
-  },
-  {
-    "id": "committee-9",
-    "acronym": "JCC",
-    "name": "Joint Crisis Committee",
-    "shortTitle": "Agenda to be announced",
-    "agenda": "The committee agenda will be announced soon.",
-    "description": "Explore international issues, exchange perspectives, and work together on solutions. Further committee details will be announced soon.",
-    "level": "Advanced",
-    "seats": "TBA",
-    "president": "Academic team to be announced",
-    "usg": "To be announced",
-    "acas": "To be announced",
-    "accentColor": "#c86868",
-    "flameFocus": "International cooperation",
-    "image": "/images/committee-placeholder.svg",
-    "gradient": "linear-gradient(155deg, #2d0e1e 0%, #15060f 100%)"
+    "id": "fort-laramie-1868",
+    "acronym": "1868",
+    "name": "1868 Fort Laramie Negotiations",
+    "agenda": "Negotiations on the Establishment of Peace, Territorial Sovereignty, and Indigenous Rights between the United States and the Indigenous Nations of the Great Plains",
+    "usg": [
+      "Doruk Munzur Tulga"
+    ],
+    "image": "/images/committees/1868.webp"
   }
 ]

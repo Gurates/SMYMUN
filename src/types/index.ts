@@ -15,18 +15,18 @@ export interface Committee {
   name: string;
   shortTitle?: string;
   agenda: string;
-  description: string;
-  level: 'Beginner' | 'Intermediate' | 'Advanced' | 'Expert' | 'Specialized Crisis';
-  seats: number | string;
-  president: string;
+  description?: string;
+  level?: 'Beginner' | 'Intermediate' | 'Advanced' | 'Expert' | 'Specialized Crisis';
+  seats?: number | string;
+  president?: string;
   usg?: string | string[];
-  acas?: string;
+  acas?: string | string[];
   ctm?: string;
   rapporteur?: string;
   hoc?: string;
   subCabinets?: string[];
-  accentColor: string;
-  flameFocus: string;
+  accentColor?: string;
+  flameFocus?: string;
   image?: string;
   gradient?: string;
 }

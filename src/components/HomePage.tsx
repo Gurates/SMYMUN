@@ -88,7 +88,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, targetDate = DEF
         </div>
       </section>
       <section className="home-highlights" aria-label="Conference highlights">
-        <button className="home-highlight" data-scroll-reveal onClick={() => onNavigate('committees')}><Landmark size={24} /><h3>{COMMITTEES_DATA.length} Committees</h3><p>Discover our General Assembly and specialized bodies.</p></button>
+        <button className="home-highlight" data-scroll-reveal onClick={() => onNavigate('committees')}><Landmark size={24} /><h3>{COMMITTEES_DATA.length} Committees</h3><p>Discover our UN bodies and specialized committees.</p></button>
         <button className="home-highlight" data-scroll-reveal onClick={() => onNavigate('committees')}><Globe size={24} /><h3>Crisis Simulation</h3><p>Step into history and shape the course of international debate.</p></button>
         <div className="home-highlight" data-scroll-reveal><MapPin size={24} /><h3>{CONFERENCE_INFO.city}</h3><p>{CONFERENCE_INFO.dates}</p></div>
       </section>
